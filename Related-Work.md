@@ -1,6 +1,6 @@
 # Related Work (Literature Review)
 
-This page serves as the main index for all detailed literature analyses conducted for this research. The works are categorized thematically to align with the project's narrative structure.
+This page serves as the main index for all detailed literature analyses conducted for this research. The works are categorized thematically to align with the research's narrative structure.
 
 Each link will lead to a dedicated analysis page within the `Related-Work` sub-directory.
 
