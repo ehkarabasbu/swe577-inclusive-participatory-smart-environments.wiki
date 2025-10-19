@@ -1,4 +1,4 @@
-# SWE 577 Project Wiki: Inclusive, Participatory Smart Environments
+# SWE 577 Research Wiki: Inclusive, Participatory Smart Environments
 
 This Wiki serves as the central knowledge base for the SWE 577 term paper. It contains the detailed work plan, in-depth analyses of academic literature, and definitions of key concepts that form the foundation of this research.
 
@@ -6,10 +6,10 @@ This Wiki serves as the central knowledge base for the SWE 577 term paper. It co
 
 ## 1. Core Documentation
 
-This section provides direct access to the primary documents that structure the project.
+This section provides direct access to the primary documents that structure the research.
 
 * **[Detailed Work Plan](./Roadmap)**: The official week-by-week work plan, outlining all tasks, deliverables, and deadlines.
-* **[Related Work](./Related-Work)**: A comprehensive and structured review of the academic literature relevant to this project.
+* **[Related Work](./Related-Work)**: A comprehensive and structured review of the academic literature relevant to this research.
 * **[Key Concepts](./Key-Concepts)**: A glossary of essential terminology, standards, and frameworks (e.g., BIM, IFC, IDS, Digital Twin).
 
 ---
@@ -33,7 +33,7 @@ The following is a structured index of the detailed literature analyses that wil
 
 ---
 
-## 3. Project Management Links
+## 3. Research Management Links
 
 * **[Repository Home](../)**: Return to the main repository page.
-* **[Task Board & Issues](../issues)**: Track weekly tasks and project milestones.
+* **[Task Board & Issues](../issues)**: Track weekly tasks and research milestones.
