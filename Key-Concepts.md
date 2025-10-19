@@ -1,6 +1,6 @@
 # Key Concepts & Glossary
 
-This page provides definitions for the essential terminology, standards, and frameworks that are central to this research. Its purpose is to create a shared vocabulary for the project.
+This page provides definitions for the essential terminology, standards, and frameworks that are central to this research. Its purpose is to create a shared vocabulary for the research.
 
 _Please note: This is an evolving glossary. New terms will be added as they are identified and analyzed in the literature review._
 
