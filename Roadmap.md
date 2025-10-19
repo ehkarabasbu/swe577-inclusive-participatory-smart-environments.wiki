@@ -1,10 +1,10 @@
-# Project Roadmap
+# Research Roadmap
 
 This document outlines the official week-by-week work plan for the term paper "Inclusive, Participatory Smart Environments." The plan prioritizes the analysis of academic works with available code implementations to ground the theoretical survey in practical software engineering contexts.
 
 | Week | Date Range    | Main Task                | Deliverable                     |
 | :--- | :------------ | :----------------------- | :------------------------------ |
-| 1    | Oct 18-24     | Project Setup            | Work Plan Submission (Oct 24)   |
+| 1    | Oct 18-24     | Research Setup           | Work Plan Submission (Oct 24)   |
 | 2    | Oct 25-31     | Foundational Papers      | 2 Wiki pages (Sanders, Wilson)  |
 | 3    | Nov 1-7       | Technical Infrastructure | 2 Wiki pages (Dave, Liciotti)   |
 | 4    | Nov 8-14      | Strategic Direction      | 2 Wiki pages + Glossary         |
