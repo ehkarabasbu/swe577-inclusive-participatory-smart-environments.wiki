@@ -6,26 +6,21 @@ _Please note: This is an evolving glossary. New terms will be added as they are 
 
 ---
 
-<!--
-### 1. Core Standards
-
-* **BIM (Building Information Modeling):**
-    * *Definition to be added.*
-
-* **IFC (Industry Foundation Classes):**
-    * *Definition to be added. ISO 16739.*
-
-* **IDS (Information Delivery Specification):**
-    * *Definition to be added. buildingSMART standard for defining data requirements.*
-
-### 2. Architectural & Methodological Concepts
-
-* **Digital Twin:**
-    * *Definition to be added. Distinction between building-scale, urban-scale, and national-scale twins.*
+### 1. Core Methodological Concepts
 
 * **Participatory Design / Co-design:**
-    * *Definition to be added. Reference to Sanders & Stappers.*
+    * *Definition:* Design approach treating end-users as active **partners** with expertise, collaborating throughout the process. (Sanders & Stappers, 2008).
+    * **Critical:** *Forms the core methodology for engaging users in our research.*
 
-* **Universal Design:**
-    * *Definition to be added. The 7 principles.*
--->
+* **"Fuzzy Front End":**
+    * *Definition:* Early, exploratory design phase; ideal for co-design. (Sanders & Stappers, 2008).
+
+### 2. Smart Environment Concepts & Challenges
+
+* **Technology Push:**
+    * *Definition:* Tech development driven by possibilities, not user needs. (Core problem identified by Wilson et al., 2015).
+    * **Critical:** *Defines the central problem our research aims to counteract.*
+
+* **Inclusive Design (in Smart Homes):**
+    * *Definition:* Designing for the widest range of users (age, disability, etc.). (Wilson et al., 2015 highlight gaps).
+    * **Critical:** *Represents the primary goal and ethical motivation of our research.*
