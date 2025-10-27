@@ -18,9 +18,9 @@ _Please note: This is an evolving glossary. New terms will be added as they are 
 ### 2. Smart Environment Concepts & Challenges
 
 * **Technology Push:**
-    * *Definition:* Tech development driven by possibilities, not user needs. (Core problem identified by Wilson et al., 2015).
+    * *Definition:* Tech development driven by possibilities, not user needs. (Core problem identified by Wilson et al., 2014).
     * **Critical:** *Defines the central problem our research aims to counteract.*
 
 * **Inclusive Design (in Smart Homes):**
-    * *Definition:* Designing for the widest range of users (age, disability, etc.). (Wilson et al., 2015 highlight gaps).
+    * *Definition:* Designing for the widest range of users (age, disability, etc.). (Wilson et al., 2014 highlight gaps).
     * **Critical:** *Represents the primary goal and ethical motivation of our research.*
