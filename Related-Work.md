@@ -154,7 +154,7 @@ Theory: [Sanders & Stappers (2008) analysis](#sanders--stappers-2008---co-creati
 
 ## Technical Case Studies
 <!--
-* [Bellini et al. (2023)](Related-Work/Paper-Analysis-Bellini-2023)
-* [Carleton (2024)](Related-Work/Paper-Analysis-Carleton-2024)
-* [mac999 (2021)](Related-Work/Paper-Analysis-mac999-2021)
+* [Aavild et al. (2024)](Related-Work/Paper-Analysis-Aavild-2024) - Building-scale user empowerment - [wcode]
+* [Adreani et al. (2024)](Related-Work/Paper-Analysis-Adreani-2024) - Urban participatory platform - [wcode]
+* [Thames Water (2024)](Related-Work/Paper-Analysis-ThamesWater-2024) - National-scale digital twin toolkit - [wcode]
 -->
