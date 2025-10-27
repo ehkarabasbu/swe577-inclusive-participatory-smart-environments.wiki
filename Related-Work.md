@@ -40,19 +40,19 @@ This is a methodological paper, not a technical one. The key concepts are about 
 
 1.  **User as Partner, Not Subject:** This is the most critical shift. Traditional design sees the user as a subject to be studied. Participatory design sees them as a partner with valid expertise.
 
-    ![The current landscape of human-centered design research](assets/sanders-fig1.png)<br>
+    ![The current landscape of human-centered design research](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig1.png)<br>
     *Fig 1. This map shows the shift from "user as subject" (left) to "user as partner" (right). (Source: Sanders & Stappers, 2008, p. 6)*
 
 2.  **The "Fuzzy Front End":** Co-design is most valuable in the messy, chaotic, exploratory phase of a research (the "fuzzy front end"), before all the requirements are known.
 
-    ![The expanding "fuzzy front end" of the design process](assets/sanders-fig2.png)<br>
+    ![The expanding "fuzzy front end" of the design process](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig2.png)<br>
     *Fig 2. The "fuzzy front end" is where co-creation happens, before traditional, linear design starts. (Source: Sanders & Stappers, 2008, p. 6)*
 
 3.  **Changing Roles:** In co-design, the roles of designer and researcher change completely.
     -   The **Researcher** becomes a **Facilitator** who brings people together.
     -   The **Designer** creates **Generative Tools** (toolkits, probes, etc.) that help non-designers express their ideas.
 
-    ![Classical vs. co-design roles](assets/sanders-fig3.png)<br>
+    ![Classical vs. co-design roles](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig3.png)<br>
     *Fig 3. Roles shift from a linear "translation" (left) to a collaborative circle (right). (Source: Sanders & Stappers, 2008, p. 11)*
 
 4.  **Everyone is Creative:** The paper's philosophy is that all people are creative, but at different levels (e.g., doing, adapting, making, creating). Our job is to provide the right tools to unlock that creativity.
@@ -67,7 +67,7 @@ We are planning to advance the research in a scalable participatory manner. In t
 -   **Role Transformation:** The shift from "passive user" to "active co-designer" is the exact transformation we need to create "smart citizens" in a smart city, rather than just "smart consumers."
 -   **Purpose-Centered Design:** The paper argues for moving from designing "products" to designing for a "purpose" (like sustainability or transformation). This maps perfectly to our multi-scale goals.
 
-    ![Traditional vs. emerging design practices](assets/sanders-tbl1.png)<br>
+    ![Traditional vs. emerging design practices](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-tbl1.png)<br>
     *Table 1. This shows the shift from product-focused design (left) to purpose-focused design (right), which is key for our research. (Source: Sanders & Stappers, 2008, p. 11)*
 
 ---
@@ -109,7 +109,7 @@ This is a review/methodological paper, so the key concepts are about how the res
 
 1.  **The Organizing Framework:** The paper's main contribution. It visually maps the nine research themes to show the disconnects. It highlights that research is strong *vertically* (e.g., engineers talking to engineers) but very weak *horizontally* (e.g., engineers not talking to social scientists).
 
-    ![Organising framework for research on smart homes and their users](assets/wilson-fig2.png)<br>
+    ![Organising framework for research on smart homes and their users](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig2.png)<br>
     *Fig 2. The core framework showing the nine themes and the "silos" between them. (Source: Wilson et al., 2015, p. 472)*
 
 2.  **The "Domestication" Problem:** A key concept is that tech fails because it's not "domesticated." It isn't designed to align with the "messy and differentiated nature of users' everyday lives," and instead tries to force users to be "neater" or more "rational."
@@ -124,7 +124,7 @@ First to mention, we are planning to advance the research in a scalable perspect
 - **Insight 2: "Domestication" Must Scale:** The "domestication" principle (tech must adapt to messy life) applies at all our scales. A "smart city" must align with "messy urban rhythms," not just be functionally efficient.
 - **Insight 3: Bridging Disciplines:** The paper proves a "Research Discipline Bridging" is needed. Our research in the end, by its nature, must act as this bridge.
 
-    ![Disciplinary groupings for n=150 publications](assets/wilson-fig1-pie.png)<br>
+    ![Disciplinary groupings for n=150 publications](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig1-pie.png)<br>
     *Fig 1. This pie chart proves the problem: Engineering (61%) dominates, while Social Science (20%) is siloed. (Source: Wilson et al., 2015, p. 465)*
 
 ---
