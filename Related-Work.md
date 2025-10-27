@@ -110,7 +110,7 @@ This is a review/methodological paper, so the key concepts are about how the res
 1.  **The Organizing Framework:** The paper's main contribution. It visually maps the nine research themes to show the disconnects. It highlights that research is strong *vertically* (e.g., engineers talking to engineers) but very weak *horizontally* (e.g., engineers not talking to social scientists).
 
     ![Organising framework for research on smart homes and their users](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig2.png)<br>
-    *Fig 2. The core framework showing the nine themes and the "silos" between them. (Source: Wilson et al., 2015, p. 472)*
+    *Fig 2. The core framework showing the nine themes and the "silos" between them. (Source: Wilson et al., 2014, p. 472)*
 
 2.  **The "Domestication" Problem:** A key concept is that tech fails because it's not "domesticated." It isn't designed to align with the "messy and differentiated nature of users' everyday lives," and instead tries to force users to be "neater" or more "rational."
 
@@ -125,7 +125,7 @@ First to mention, we are planning to advance the research in a scalable perspect
 - **Insight 3: Bridging Disciplines:** The paper proves a "Research Discipline Bridging" is needed. Our research in the end, by its nature, must act as this bridge.
 
     ![Disciplinary groupings for n=150 publications](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig1-pie.png)<br>
-    *Fig 1. This pie chart proves the problem: Engineering (61%) dominates, while Social Science (20%) is siloed. (Source: Wilson et al., 2015, p. 465)*
+    *Fig 1. This pie chart proves the problem: Engineering (61%) dominates, while Social Science (20%) is siloed. (Source: Wilson et al., 2014, p. 465)*
 
 ---
 
