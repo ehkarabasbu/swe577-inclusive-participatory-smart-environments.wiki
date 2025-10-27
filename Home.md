@@ -19,8 +19,7 @@ This section provides direct access to the primary documents that structure the 
 The following is a structured index of the detailed literature analyses that will be conducted, based on the official work plan. Each entry will link to a dedicated page containing a full summary, technical analysis, and relevance assessment.
 
 ### Foundational & Methodological Papers
-* *Analysis of:* Sanders & Stappers (2008); Wilson et al. (2015)
-<!-- * *Analysis of:* [Sanders & Stappers (2008)](./Related-Work/Paper-Analysis-Sanders-2008); Wilson et al. (2015) -->
+* *Analysis of:* Sanders & Stappers (2008); Wilson et al. (2014)
 
 ### Core Technical Papers (SWE & BIM Integration)
 * *Analysis of:* Dave et al. (2018); Liciotti et al. (2020)
@@ -29,7 +28,7 @@ The following is a structured index of the detailed literature analyses that wil
 * *Analysis of:* Mendonça & Ferreira (2024); Zhou et al. (2024)
 
 ### Technical Case Studies
-* *Analysis of:* Bellini et al. (2023); Carleton (2024); mac999 (2021) 
+* *Analysis of:* Aavild et al. (2024); Adreani et al. (2024); Thames Water (2024)
 
 ---
 
