@@ -100,7 +100,7 @@ Theory: [Wilson et al. (2014) analysis](#wilson-et-al-2014---smart-homes-and-the
 #### Core Idea
 This paper is a major systematic review (150 publications) that identifies the core problem in smart home research: the field is driven by "technology-push" rather than actual user needs. Its main contribution is creating an "organizing framework" that maps out the nine key research themes and shows that different fields (like engineering and social science) are working in silos and not collaborating.
 
-## Relevance for Our Research
+#### Relevance for Our Research
 This paper is **critical for defining the problem** our research is trying to solve. It provides the evidence that the current "technology-push" approach is failing. Its call to redefine "smart" based on users' messy, real lives directly supports our research's goal of using participatory mechanisms across the building, urban, and national scales.
 
 
