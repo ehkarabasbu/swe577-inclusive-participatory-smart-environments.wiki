@@ -24,63 +24,60 @@ _Please note: Empty subheadings below indicate that the content for these sectio
 
 ---
 
-#### Core Idea
-This paper is foundational for our research. It defines **co-creation** (any collective creativity) and **co-design** (using co-creation in the whole design process).
+####  The Big Idea
 
-The main argument is the shift from "user-centered design" (where the user is a passive subject to be studied) to "participatory design" (where the user is an active partner in designing).
+This paper is basically our manifesto. It lays out the difference between **co-creation** (people making stuff together) and **co-design** (making that the *entire* way you design things).
 
-#### Relevance for Our Research
-This paper provides the "why" and "how" for our multi-scale participatory framework. It gives us a theoretical basis for treating stakeholders (like residents, communities, and policymakers) as **active co-designers** in smart environments, not just passive end-users.
+The core argument? We need to stop treating users like lab rats ("user-centered design") and start treating them like actual partners in the design process ("participatory design"). It's a simple shift, but it changes everything.
+
+#### Why It's a Big Deal for Us
+
+This paper gives us the 'why' for our whole research. It's the theoretical backbone for our multi-scale participatory framework. It gives us permission—no, it gives us a *mandate*—to treat residents, communities, and policymakers as **active co-designers**, not just people who will eventually use whatever we build.
 
 ---
 
-#### Key Concepts from the Paper
+####  The Key Takeaways
 
-This is a methodological paper, not a technical one. The key concepts are about the *design process* itself.
+This isn't a tech paper; it's about the *process*. And the ideas are gold.
 
-1.  **User as Partner, Not Subject:** This is the most critical shift. Traditional design sees the user as a subject to be studied. Participatory design sees them as a partner with valid expertise.
+1.  **Users are Partners, Not Subjects.** This is the big one. Stop observing users from behind a one-way mirror. Bring them into the room. Their experience is a form of expertise.
 
     ![The current landscape of human-centered design research](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig1.png)<br>
-    *Fig 1. This map shows the shift from "user as subject" (left) to "user as partner" (right). (Source: Sanders & Stappers, 2008, p. 6)*
+    *Fig 1. The map that shows the journey from "user as subject" to "user as partner." We're living on the right side of this map. (Source: Sanders & Stappers, 2008, p. 6)*
 
-2.  **The "Fuzzy Front End":** Co-design is most valuable in the messy, chaotic, exploratory phase of a research (the "fuzzy front end"), before all the requirements are known.
+2.  **Embrace the "Fuzzy Front End."** Co-design is at its best in the beginning, when everything is messy and nobody knows the right answer yet. That's where the breakthroughs happen.
 
     ![The expanding "fuzzy front end" of the design process](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig2.png)<br>
-    *Fig 2. The "fuzzy front end" is where co-creation happens, before traditional, linear design starts. (Source: Sanders & Stappers, 2008, p. 6)*
+    *Fig 2. The "fuzzy front end" is our playground. It's where co-creation happens before the boring, linear design process takes over. (Source: Sanders & Stappers, 2008, p. 6)*
 
-3.  **Changing Roles:** In co-design, the roles of designer and researcher change completely.
-    -   The **Researcher** becomes a **Facilitator** who brings people together.
-    -   The **Designer** creates **Generative Tools** (toolkits, probes, etc.) that help non-designers express their ideas.
+3.  **Our Jobs Change.** When you do co-design, you're not just a "researcher" or "designer" anymore.
+    -   The **Researcher** becomes a **Facilitator**, someone who just brings people together and helps them talk.
+    -   The **Designer** becomes a maker of **Generative Tools**—cool toolkits and probes that help regular people express their big ideas.
 
-    ![Classical vs. co-design roles](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-fig3.png)<br>
-    *Fig 3. Roles shift from a linear "translation" (left) to a collaborative circle (right). (Source: Sanders & Stappers, 2008, p. 11)*
-
-4.  **Everyone is Creative:** The paper's philosophy is that all people are creative, but at different levels (e.g., doing, adapting, making, creating). Our job is to provide the right tools to unlock that creativity.
+4.  **Everyone's Creative. Accept It.** The paper's whole vibe is that everyone has a creative spark. Our job isn't to *be* the creativity; it's to provide the tools to unlock it in others.
 
 ---
 
-#### Key Insights for Our Framework
+#### What This Means for Our Framework
 
-We are planning to advance the research in a scalable participatory manner. In this respect, we can directly apply these concepts to our multi-scale (Building, Urban, National) framework:
+We can take these ideas and apply them directly to our multi-scale (Building, Urban, National) framework.
 
--   **Scalable Model:** The "four levels of creativity" (doing, adapting, etc.) give us a model for *how* to engage different stakeholders at different scales. A resident (building scale) might be at the "making" level, while a policymaker (national scale) might be at the "adapting" level.
--   **Role Transformation:** The shift from "passive user" to "active co-designer" is the exact transformation we need to create "smart citizens" in a smart city, rather than just "smart consumers."
--   **Purpose-Centered Design:** The paper argues for moving from designing "products" to designing for a "purpose" (like sustainability or transformation). This maps perfectly to our multi-scale goals.
-
-    ![Traditional vs. emerging design practices](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/sanders-tbl1.png)<br>
-    *Table 1. This shows the shift from product-focused design (left) to purpose-focused design (right), which is key for our research. (Source: Sanders & Stappers, 2008, p. 11)*
+-   **A Model That Scales:** The "four levels of creativity" give us a way to think about *how* to plug different people in at different scales. A resident in a building might be at the "making" level, while a city planner is at the "adapting" level.
+-   **Smart Citizens, Not Smart Consumers:** This is the mindset shift we need. We're not just building tech for people to consume. We're building tools for them to become active co-designers of their own environment.
+-   **Designing for a Purpose:** The paper pushes for designing for a "purpose" (like sustainability) instead of just designing a "product." This is exactly what we're trying to do with our multi-scale goals.
 
 ---
 
-#### Limitations & Future Work
-The paper is great, but it has some limitations we should be aware of:
--   It focuses almost entirely on the **front-end design phase**, not on long-term operation or implementation.
--   It acknowledges a risk of "elite participation" (only listening to "lead users") which we must avoid to be truly inclusive.
--   It doesn't provide clear metrics to measure *if* a co-design process was successful.
+####  In reality...
+The paper is amazing, but we can talk about what are (in layman's terms) missing.
+-   It's all about the fuzzy front-end. It doesn't say much about how to keep the participation going long-term.
+-   It admits there's a risk of only listening to the loudest voices ("lead users"). We have to be careful to be truly inclusive.
+-   It doesn't give us a clear way to measure if our co-design process is actually working.
 
 ---
+
 **Cross-References:** <br>
-Theory: [Wilson et al. (2014) analysis](#wilson-et-al-2014---smart-homes-and-their-users-a-systematic-analysis) (Contrasts this "user as partner" idea with the "technology-push" problem in smart homes)
+Theory: [Wilson et al. (2014) analysis](#wilson-et-al-2014---smart-homes-and-their-users-a-systematic-analysis) (This paper's "user as partner" idea is the perfect antidote to the "technology-push" problem Wilson found)
 <br>
 </details>
 
@@ -97,46 +94,51 @@ Theory: [Wilson et al. (2014) analysis](#wilson-et-al-2014---smart-homes-and-the
 - **ResearchGate:** [Link](https://www.researchgate.net/publication/271952932_Smart_homes_and_their_users_A_systematic_analysis_and_key_challenges)
 
 ---
-#### Core Idea
-This paper is a major systematic review (150 publications) that identifies the core problem in smart home research: the field is driven by "technology-push" rather than actual user needs. Its main contribution is creating an "organizing framework" that maps out the nine key research themes and shows that different fields (like engineering and social science) are working in silos and not collaborating.
+#### The Big Problem, Laid Bare
 
-#### Relevance for Our Research
-This paper is **critical for defining the problem** our research is trying to solve. It provides the evidence that the current "technology-push" approach is failing. Its call to redefine "smart" based on users' messy, real lives directly supports our research's goal of using participatory mechanisms across the building, urban, and national scales.
+This paper is a huge deal for us. It's a massive review of 150 different studies, and it basically proves the core problem we're trying to solve: the whole smart home field is driven by what's technologically possible ("technology-push"), not what people actually need or want.
 
+Its biggest contribution is a framework that maps out all the research themes and shows, clear as day, that everyone is stuck in their own bubble. The engineers are talking to engineers, the social scientists are talking to social scientists, and nobody is talking to each other.
 
-#### Key Concepts from the Paper
-This is a review/methodological paper, so the key concepts are about how the research field is structured.
+#### Why This Justifies Our Entire Research
 
-1.  **The Organizing Framework:** The paper's main contribution. It visually maps the nine research themes to show the disconnects. It highlights that research is strong *vertically* (e.g., engineers talking to engineers) but very weak *horizontally* (e.g., engineers not talking to social scientists).
+This paper is the "problem statement" for our research. It hands us the evidence on a silver platter that the old way of doing things is broken. When they call for redefining "smart" around the messy reality of people's lives, they're basically writing the mission statement for our participatory framework.
+
+#### Key Ideas We're Stealing
+
+This is a review paper, so the good stuff is in how they break down the field.
+
+1.  **The Organizing Framework:** This is their masterpiece. A map of nine research themes that proves the disconnect. Research is strong vertically (within a discipline) but incredibly weak horizontally (between disciplines).
 
     ![Organising framework for research on smart homes and their users](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig2.png)<br>
-    *Fig 2. The core framework showing the nine themes and the "silos" between them. (Source: Wilson et al., 2014, p. 472)*
+    *Fig 2. The framework that shows the nine themes and the giant walls between them. We need to be the bridge. (Source: Wilson et al., 2015, p. 472)*
 
-2.  **The "Domestication" Problem:** A key concept is that tech fails because it's not "domesticated." It isn't designed to align with the "messy and differentiated nature of users' everyday lives," and instead tries to force users to be "neater" or more "rational."
+2.  **The "Domestication" Problem:** This is a fantastic term. Tech fails, they argue, because it's not "domesticated." It isn't designed to fit into the "messy and differentiated nature of users' everyday lives." Instead, it tries to make *us* neater and more rational for the tech's benefit. It's backwards.
 
-3.  **Critical Inclusivity Gaps:** The review proves that most smart home research has major gaps. It assumes the user is a "unitary, rational, male, tech-savvy household head," ignoring diverse families, children, and different gender roles.
+3.  **Who Are We Forgetting?** The review proves that most smart home research is designed for a "unitary, rational, male, tech-savvy household head." It completely ignores diverse families, kids, and different gender roles. It's a massive blind spot.
 
 ---
 
-#### Key Insights for Our Framework
-First to mention, we are planning to advance the research in a scalable perspective. If it goes as planned;
-- **Insight 1: Multi-View Integration:** Our framework *must* be the bridge that this paper shows is missing. We need to integrate the **Functional** (services), **Instrumental** (energy/data), and **Socio-Technical** (real-life adoption) views, which are currently siloed.
-- **Insight 2: "Domestication" Must Scale:** The "domestication" principle (tech must adapt to messy life) applies at all our scales. A "smart city" must align with "messy urban rhythms," not just be functionally efficient.
-- **Insight 3: Bridging Disciplines:** The paper proves a "Research Discipline Bridging" is needed. Our research in the end, by its nature, must act as this bridge.
+#### How This Shapes Our Framework
+
+- **We Have to Be the Bridge:** Our framework *must* be the bridge this paper proves is missing. We have to connect the Functional (what it does), Instrumental (the data), and Socio-Technical (real life) views.
+- **"Domestication" at Every Scale:** This idea of "domestication" has to apply everywhere in our framework. A smart city shouldn't just be efficient; it has to vibe with the "messy urban rhythms" of its people.
+- **Proof We Need to Be Interdisciplinary:** This paper is the evidence. Our research, by its very nature, has to be the bridge between these siloed disciplines.
 
     ![Disciplinary groupings for n=150 publications](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/wilson-fig1-pie.png)<br>
-    *Fig 1. This pie chart proves the problem: Engineering (61%) dominates, while Social Science (20%) is siloed. (Source: Wilson et al., 2014, p. 465)*
+    *Fig 1. The pie chart that says it all. Engineering (61%) is running the show, while Social Science (20%) is off in its own corner. (Source: Wilson et al., 2015, p. 465)*
 
 ---
 
-#### Limitations & Future Work
-- **Limitation:** Most studies reviewed are based in labs or are short-term trials, so there is little data on long-term, real-world validation.
-- **Future Work:** The paper explicitly calls for research that "strengthens linkages between functional, instrumental, and socio-technical communities"—which is exactly what our framework aims to do.
+#### The Blanks They Left for Us
+
+- Most of the studies they looked at were in labs or were super short-term. There's almost no data on how this stuff works in the real world over the long haul.
+- The paper is (in layman's terms) a call to arms for research that "strengthens linkages between functional, instrumental, and socio-technical communities." That's us. That's exactly what our framework is supposed to do.
 
 ---
 
-**Cross-References:** <br>
-Theory: [Sanders & Stappers (2008) analysis](#sanders--stappers-2008---co-creation-and-the-new-landscapes-of-design) (Provides the "how" for the participatory design methods that this paper proves are needed)
+**Cross-References:**
+Theory: [Sanders & Stappers (2008) analysis](#sanders--stappers-2008---co-creation-and-the-new-landscapes-of-design) (This paper proves *why* we need the participatory methods that Sanders & Stappers gave us the *how* for)
 <br>
 </details>
 
