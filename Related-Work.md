@@ -104,7 +104,7 @@ Its biggest contribution is a framework that maps out all the research themes an
 
 This paper is the "problem statement" for our research. It hands us the evidence on a silver platter that the old way of doing things is broken. When they call for redefining "smart" around the messy reality of people's lives, they're basically writing the mission statement for our participatory framework.
 
-#### Key Ideas We're Stealing
+#### Key Ideas We're Receiving
 
 This is a review paper, so the good stuff is in how they break down the field.
 
