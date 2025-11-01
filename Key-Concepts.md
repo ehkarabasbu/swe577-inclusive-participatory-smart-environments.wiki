@@ -24,3 +24,17 @@ _Please note: This is an evolving glossary. New terms will be added as they are 
 * **Inclusive Design (in Smart Homes):**
     * *Definition:* Designing for the widest range of users (age, disability, etc.). (Wilson et al., 2014 highlight gaps).
     * **Critical:** *Represents the primary goal and ethical motivation of our research.*
+
+### 3. Smart Environment Technical Integrations
+
+* **BIM-IoT Integration:**
+    * *Definition:* Connects 3D building models (BIM/IFC) to live IoT sensors using a 3-layer system (Dave et al., 2018).
+    * **Important:** *This is the "how-to" guide for our research's core SWE+Architecture goal, letting our system know **where** things are happening.*
+
+* **Open Messaging Standards (O-MI / O-DF):**
+    * *Definition:* A common "language" that lets all parts (BIM, sensors, apps) talk to each other instead of being in closed silos (Dave et al., 2018).
+    * **Critical:** *This is the key to making our system "participatory" by providing an open API for users to control their space.*
+
+* **Human Activity Recognition (HAR):**
+    * *Definition:* Using deep learning (LSTM) to guess what a person is doing (like "cooking" or "sleeping") from simple sensor data (Liciotti et al., 2020).
+    * **Important:** *This provides the "what" (activity) our system needs for its "inclusive" goal, specifically for **AAL** (Active and Assisted Living) scenarios.*
