@@ -152,7 +152,7 @@ Theory: [Sanders & Stappers (2008) analysis](#sanders--stappers-2008---co-creati
 
 - **DOI:** https://doi.org/10.1016/j.autcon.2018.07.022
 - **Code Source:** [Frontend](https://github.com/AaltoAsia/Otaniemi3D) , [Backend](https://github.com/AaltoAsia/O-MI)
-- **Code Analysis:** [Link](../../blob/main/code/dave-et-al-2018.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/dave-et-al-2018.md)
 - **ResearchGate:** [Link](https://www.researchgate.net/publication/328664577_A_framework_for_integrating_BIM_and_IoT_through_open_standards)
 
 ---
@@ -219,7 +219,7 @@ Challenges: [Wilson et al. (2014)](#wilson-et-al-2014---smart-homes-and-their-us
 
 - **DOI:** https://doi.org/10.1016/j.neucom.2018.10.104
 - **Code Source:** [Link](https://github.com/danielelic/deep-casas)
-- **Code Analysis:** [Link](../../blob/main/code/liciotti-et-al-2020.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/liciotti-et-al-2020.md)
 - **ResearchGate:** [Link](https://www.researchgate.net/publication/332634798_A_Sequential_Deep_Learning_Application_for_Recognising_Human_Activities_in_Smart_Homes)
 
 ---
@@ -279,7 +279,7 @@ Infrastructure: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrat
 > Mendonça, E. A., & Ferreira, S. L. (2024). A Use Case for Automated Code Compliance Checking of Accessibility Requirements in Portugal using the Information Delivery Specification (IDS). *In Proceedings of the CIB W78 Conference 2024*.
 
 - **Code Source:** [Link](https://github.com/buildingSMART/IDS)
-- **Code Analysis:** [Link](../../blob/main/code/mendonca-ferreira-2024.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/mendonca-ferreira-2024.md)
 - **Google Scholar:** [Link](https://scholar.google.com/scholar?q=A+Use+Case+for+Automated+Code+Compliance+Checking+of+Accessibility+Requirements+in+Portugal+using+the+Information+Delivery+Specification+(IDS)+Mendon%C3%A7a+Ferreira+2024)
 - **ResearchGate:** [Link](https://www.researchgate.net/publication/370439774_Automated_code_compliance_checking_research_based_on_BIM_and_knowledge_graph)
 
