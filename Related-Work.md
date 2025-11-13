@@ -270,14 +270,118 @@ Challenges: [Wilson et al. (2014)](#wilson-et-al-2014---smart-homes-and-their-us
 Infrastructure: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (Dave's "where" + Liciotti's "what" = Full Context) <br>
 </details>
 
-
-
-
 ## Strategic & Contextual Papers
-<!--
-* [Mendonça & Ferreira (2024)](Related-Work/Paper-Analysis-Mendonca-2024)
-* [Zhou et al. (2024)](Related-Work/Paper-Analysis-Zhou-2024)
--->
+### [Mendonça & Ferreira, 2024] - Automated Code Compliance Checking using IDS
+<details>
+<summary>View Analysis Details</summary>
+
+#### Citation (APA 7)
+> Mendonça, E. A., & Ferreira, S. L. (2024). A Use Case for Automated Code Compliance Checking of Accessibility Requirements in Portugal using the Information Delivery Specification (IDS). *In Proceedings of the CIB W78 Conference 2024*.
+
+- **Code Source:** [Link](https://github.com/buildingSMART/IDS)
+- **Code Analysis:** [Link](../../blob/main/code/mendonca-ferreira-2024.md)
+- **Google Scholar:** [Link](https://scholar.google.com/scholar?q=A+Use+Case+for+Automated+Code+Compliance+Checking+of+Accessibility+Requirements+in+Portugal+using+the+Information+Delivery+Specification+(IDS)+Mendon%C3%A7a+Ferreira+2024)
+- **ResearchGate:** [Link](https://www.researchgate.net/publication/370439774_Automated_code_compliance_checking_research_based_on_BIM_and_knowledge_graph)
+
+---
+
+We can say that this is a lighbulb moment for us. Dave's paper already showed us how to hook up BIM with IoT and let users actually control things—that was huge. But here's what Dave didn't cover: how do you make sure the building model is even *legal* in the first place? Like, does it actually meet accessibility codes? That's where Mendonça comes in. This paper tackles a totally different "how"—automated compliance checking using IFC and IDS. It's super practical. You feed it a BIM model, it spits out whether your design breaks any rules. For our SWE+Architecture framework, this is the missing validation layer at the building scale.
+
+#### From Word Documents to Actual Code
+
+How do we get a computer to understand a legal document? That's the core problem this paper solves. Dave's work showed us how to connect BIM to IoT, but it didn't care if the BIM model was actually up to code. This paper fills that huge gap. It uses the Information Delivery Specification (IDS) to define and check rules. The best part is their process map, which shows that you don't even need to be a programmer. A "Rule Expert" can translate the rules into a format the machine can use.
+
+![Information exchange process map](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/mendonca-fig1.png)<br>
+*Fig 1. This map shows how a rule expert, not a coder, can define requirements (EIR) that get turned into an IDS file for automated checking. This is huge. (Source: Mendonça & Ferreira, 2024)*
+
+#### RASE and IDS: A Perfect Match
+
+It turns out the RASE method (Requirement, Applicability, Selection, Exception) they talk about is a perfect fit for the IDS schema. This gives us a clear, structured way to break down our own design rules. A fuzzy rule like "all common areas must be accessible" can be turned into specific, checkable properties and values in an IDS file.
+
+#### The Code That Does the Work
+
+The heart of their system is the IDS file itself—it's just XML, but it's structured in a really smart way. We dove into the code examples in the analysis, and this snippet says it all. It shows how you can filter a rule to apply *only* to very specific elements. This is where the human-readable rule becomes machine-readable.
+
+```xml
+<ids:applicability minOccurs="0" maxOccurs="unbounded">
+    <ids:entity>
+        <ids:name>
+            <xs:restriction base="xs:string">
+                <xs:pattern value="IFCWALL|IFCWALLSTANDARDCASE"/>
+            </xs:restriction>
+        </ids:name>
+    </ids:entity>
+    <ids:property dataType="IFCBOOLEAN">
+        <ids:propertySet>
+            <ids:simpleValue>Pset_WallCommon</ids:simpleValue>
+        </ids:propertySet>
+        <ids:baseName>
+            <ids:simpleValue>IsExternal</ids:simpleValue>
+        </ids:baseName>
+        <ids:value>
+            <ids:simpleValue>true</ids:simpleValue>
+        </ids:value>
+    </ids:property>
+</ids:applicability>
+```
+We can describe it as a game-changer. We're moving past just checking "all doors" and into semantic, property-based rules like "only doors that are public and have a fire rating." This is how we can build a compliance system that's actually intelligent.
+
+#### Where We Come In
+
+The paper admits a limitation: IDS is great for checking text and numbers, but it can't handle complex geometry or spatial relationships. That's our opening. What if we could combine this IDS-based checking with more advanced spatial analysis? Maybe something like what Liciotti's paper hinted at for context. We might have a compliance-checking system that's truly robust with this way.
+
+---
+
+**Cross-References:** <br>
+Infrastructure: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (This adds the missing validation layer to Dave's BIM-IoT world) <br>
+Context: [Liciotti et al. (2020)](#liciotti-et-al-2020---a-sequential-deep-learning-application-for-recognising-human-activities-in-smart-homes) (Imagine combining this with Liciotti's activity recognition for live compliance checks, that should be a good try.) <br>
+</details>
+
+### [Zhou et al., 2024] - Smart Cities for People with Disabilities
+<details>
+<summary>View Analysis Details</summary>
+
+#### Citation (APA 7)
+> Zhou, S., Loiacono, E. T., & Kordzadeh, N. (2024). Smart cities for people with disabilities: a systematic literature review and future research directions. *European Journal of Information Systems*, *33*(6), 845-862. https://doi.org/10.1080/0960085X.2023.2297974
+
+- **DOI:** https://doi.org/10.1080/0960085X.2023.2297974
+- **Code Source:** N/A (Review paper)
+- **Google Scholar:** [Link](https://scholar.google.com/scholar?q=Smart+cities+for+people+with+disabilities:+a+systematic+literature+review+and+future+research+directions)
+- **Semantic Scholar:** [Link](https://www.semanticscholar.org/paper/Smart-cities-for-people-with-disabilities%3A-a-review-Zhou-Loiacono-Mello/5ed2f72619058ec9f34a51878c0d4a8c54d6e9e8)
+
+---
+
+This paper is basically the strategic map for our entire research. It's a huge review of 83 articles that confirms the big problem we're trying to solve: smart city development is all about the tech and almost completely ignores people with disabilities. The "Quadruple Helix Model" they propose? It's the perfect framework for the multi-stakeholder collaboration we want to build across all our scales.
+
+#### The Quadruple Helix: Our Blueprint for Collaboration
+
+For us, the most valuable feature of this paper is the Quadruple Helix Model. It takes the old, tired university-industry-government triangle and adds the most important part: **citizens**. This is Sanders' co-design philosophy and Wilson's critique of tech-push all rolled into one strategic model. We're adopting this as the blueprint for our framework, period.
+
+![Quadruple Helix Model](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/zhou-fig1.png)<br>
+*Fig 1. The Quadruple Helix Model. It puts citizens right at the center of everything, which is exactly where they should be. This is our guide. (Source: Zhou et al., 2024)*
+
+#### Signs That Show We're In Good Shape
+
+The findings in this paper is relaxative to read, because they give us a good reason to progress with a belief that our research is aimed at the right target. Their analysis shows that most of the existing work is techno-centric—it's all about what industry can build. The humanist, citizen-focused stuff is a tiny fraction of the conversation. That's the gap we're here to fill.
+
+![Categorization of Reviewed Articles](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/zhou-fig3.png)<br>
+*Fig 3. This chart says it all: a massive bias towards industry-led, tech-focused work, with almost no attention paid to collaboration or what citizens actually need. (Source: Zhou et al., 2024)*
+
+#### Connecting the Big Picture to the Details
+
+This review is the glue between Sanders' high-level theory and the detailed technical work of Dave and Mendonça. Mendonça & Ferreira showed us how to automate one little accessibility rule with IDS. But this paper gives us the *why*. It provides the macro-level argument for why that kind of work is so critical and how it needs to fit into a bigger, collaborative picture. Without all four helices, they argue, smart cities will just keep pushing vulnerable people to the margins.
+
+#### It's a Sociotechnical Problem, Not Just a Tech Problem
+
+The authors are practically screaming for a renewed focus on the sociotechnical perspective—the very heart of our SWE+Architecture approach. They argue that we have to get beyond just the tech and start dealing with the social, psychological, and policy side of things. We can consider this is as a huge validation for our decision to ground our framework in the real-world needs of users, not just in what's technically possible.
+
+---
+
+**Cross-References:** <br>
+Theory: [Sanders & Stappers (2008)](#sanders--stappers-2008---co-creation-and-the-new-landscapes-of-design) (The Quadruple Helix is how you actually *do* Sanders' participatory philosophy at a strategic level) <br>
+Challenges: [Wilson et al. (2014)](#wilson-et-al-2014---smart-homes-and-their-users-a-systematic-analysis) (This model is the solution to the disciplinary silos that Wilson identified) <br>
+Implementation: [Mendonça & Ferreira (2024)](#mendonça--ferreira-2024---automated-code-compliance-checking-using-ids) (This gives the micro-level example of the policy-driven tech that Zhou's paper calls for at the macro-level)
+</details>
 
 ## Technical Case Studies
 <!--
