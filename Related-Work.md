@@ -566,3 +566,40 @@ BIM/IoT Bridge: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrat
 National Framework: [Zhou et al. (2022)](#zhou-et-al-2024---smart-cities-for-people-with-disabilities) (Policy context)
 
 </details>
+
+### Comparative Analysis of Technical Implementations
+<details>
+<summary>View Comparison Details</summary> <br>
+
+When we looked at these three papers side-by-side, we realized they aren't just three random case studies. They actually seem to represent the same core idea—participation and open data—just playing out at three completely different scales. It felt a bit like zooming out on Google Earth: starting from a single living room, pulling back to a city district, and finally looking at a whole national network.
+
+Here is a quick breakdown of how we think they compare:
+
+| Feature | **Aalvid et al. (2024)** | **Adreani et al. (2024)** | **Thames Water (2024)** |
+| :--- | :--- | :--- | :--- |
+| **Scale** | **Building (Home)** | **Urban (City)** | **National (Infrastructure)** |
+| **What is being integrated?** | Smart home devices (lights, sensors) | City domains (traffic, energy, waste) | Water network assets & leakage data |
+| **The "Glue" (Technology)** | Home Assistant + gRPC for local devices | FIWARE brokers + BIMserver + KM4City | PostGIS (spatial) + Neo4j (graph) |
+| **Open Standards** | Docker, gRPC (mostly for portability) | IFC, FIWARE, RDF/OWL, CityGML | GeoJSON, IFC via BIMserver |
+| **Key Takeaway for Us** | Users aren't locked into one vendor; they can mix and match hardware. | Citizens might actually see the impact of decisions (like traffic changes) before they happen. | Infrastructure data doesn't have to be a secret; it can be an open commons. |
+
+---
+
+#### What We Think This Means for Our Framework
+
+Honestly, the most interesting thing for us was seeing the pattern repeat.
+
+**Aalvid** showed us that at the building level, "participation" means the user can physically plug in a new device and the system just accepts it. It’s hands-on.
+
+**Adreani** took that same idea but scaled it up. You can't "plug in" a building to a city, but you can plug in *data*. Their use of FIWARE seems to act like a universal socket for city information. It suggests that a "Digital Twin" isn't just a 3D model, but maybe a place where citizens can ask "what if?" questions.
+
+**Thames Water** was a bit of a surprise. We usually think of water companies as closed-off, but they put their code on GitHub. It made us realize that at the national scale, participation might look more like "open source collaboration" than just filling out a survey.
+
+**The Common Thread:**
+They all seem to rely on breaking down silos.
+*   Aalvid breaks hardware silos (doesn't matter who made your lightbulb).
+*   Adreani breaks data silos (traffic data talks to energy data).
+*   Thames Water breaks organizational silos (a utility company sharing code with the public).
+
+This reinforces our idea that our framework needs to be "open" at every single layer, or the connection between scales probably won't work.
+</details>
