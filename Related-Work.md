@@ -393,7 +393,7 @@ Implementation: [Mendonça & Ferreira (2024)](#mendonça--ferreira-2024---automa
 
 - **DOI:** https://doi.org/10.1145/3703790.3703828
 - **Code Source:** [Link](https://github.com/h98h9h9h90k9k0k09k0j/core)
-- **Code Analysis:** [Link](../../blob/main/code/aavild-et-al-2024.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/aavild-et-al-2024.md)
 - **Google Scholar:** [Link](https://scholar.google.com/scholar?q=Distributed+Home+Automation+with+Home+Assistant+Aavild+2024)
 
 ---
@@ -453,7 +453,7 @@ Comparison: [Liciotti et al. (2020)](#liciotti-et-al-2020---a-sequential-deep-le
 
 - **DOI:** https://doi.org/10.1109/ACCESS.2024.3406795
 - **Code Source:** [Link](https://github.com/disit/snap4city)
-- **Code Analysis:** [Link](../../blob/main/code/adreani-et-al-2024.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/adreani-et-al-2024.md)
 - **Google Scholar:** [Link](https://scholar.google.com/scholar?q=Smart+City+Digital+Twin+Framework+Adreani+2024)
 - **ResearchGate:** [Link](https://www.researchgate.net/publication/375921774_Smart_City_Digital_Twin_Framework_for_Real-Time_Multi-Data_Integration_and_Wide_Public_Distribution)
 - **IEEE Xplore:** [Link](https://ieeexplore.ieee.org/document/10540577)
@@ -522,7 +522,7 @@ Compliance: [Mendonça & Ferreira (2024)](#mendonça--ferreira-2024---automated-
 - **Ofwat Competetion Result Webpage**: [Link](https://waterinnovation.challenges.org/winners/unlocking-digital-twins/)
 - **Thames Water Project Webpage**: [Link](https://www.thameswater.co.uk/about-us/innovation/unlocking-digital-twins)
 - **Code Source:** [UDT Toolkit Repository](https://github.com/Sand-EnterpriseAI/udt-clean-water-toolkit)
-- **Code Analysis:** [Link](../../blob/main/code/ofwat-thames-2024.md)
+- **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/ofwat-thames-2024.md)
 
 ---
 
