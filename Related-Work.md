@@ -384,8 +384,185 @@ Implementation: [Mendonça & Ferreira (2024)](#mendonça--ferreira-2024---automa
 </details>
 
 ## Technical Case Studies
-<!--
-* [Aavild et al. (2024)](Related-Work/Paper-Analysis-Aavild-2024) - Building-scale user empowerment - [wcode]
-* [Adreani et al. (2024)](Related-Work/Paper-Analysis-Adreani-2024) - Urban participatory platform - [wcode]
-* [Thames Water (2024)](Related-Work/Paper-Analysis-ThamesWater-2024) - National-scale digital twin toolkit - [wcode]
--->
+### [Aavild et al., 2024] - Distributed Home Automation with Home Assistant
+<details>
+<summary>View Analysis Details</summary>
+
+#### Citation (APA 7)
+> Aavild, A. P., Rosenkrantz de Lasson, A., Moesgaard, C., Christensen, E., Moreschini, S., Hastbacka, D., Taibi, D., & Albano, M. (2024). Distributed Home Automation with Home Assistant. In *IoT '24: Proceedings of the 14th International Conference on the Internet of Things* (pp. 206-212). Association for Computing Machinery (ACM). https://doi.org/10.1145/3703790.3703828
+
+- **DOI:** https://doi.org/10.1145/3703790.3703828
+- **Code Source:** [Link](https://github.com/h98h9h9h90k9k0k09k0j/core)
+- **Code Analysis:** [Link](../../blob/main/code/aavild-et-al-2024.md)
+- **Google Scholar:** [Link](https://scholar.google.com/scholar?q=Distributed+Home+Automation+with+Home+Assistant+Aavild+2024)
+
+---
+
+**The Raspberry Pi Problem**
+
+So here's the thing. Sanders told us users should be partners, Wilson showed smart homes are broken, Dave gave us BIM/IoT integration. Great. But what happens when you actually try to run face recognition on a Raspberry Pi that's also supposed to control your lights, thermostat, and security cameras? It chokes a lot.
+
+That's the real-world problem nobody tackled until Aavild's team. And their fix? Just send the heavy stuff somewhere else. Sounds simple because it is.
+
+![Distributed Architecture](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/aavild-fig2.png)<br>
+*Fig 2. External devices ("Pleovisor") handle the heavy processing while main Supervisor orchestrates. (Source: Aavild et al., 2024)*
+
+**Why This Actually Matters**
+
+They modified Home Assistant to distribute Docker containers across multiple devices. An old laptop with an i7 and GTX 1080? Perfect for video processing. That Raspberry Pi? Just coordinates everything. The performance data backs this up (CPU usage dropped from 73-86% down to manageable levels when they offloaded tasks) .
+
+The tech is gRPC for communication. Bidirectional streaming means frames go out, results come back, all async. Here's how they connect external devices:
+
+```python
+class ExternalDeviceManager:
+    """Manages connection to a single external device"""
+    def __init__(self, device_id, ip_address):
+        self.channel = grpc.insecure_channel(f'{ip_address}:50051')
+        self.stub = VideoStreamerStub(self.channel)
+    
+    def process_stream(self, camera_stream, task_type):
+        response = self.stub.ProcessVideo(
+            self._create_request(camera_stream, task_type)
+        )
+        return response
+```
+
+Just a gRPC channel. That's it. Works great.
+
+**User Empowerment, For Real**
+
+What struck us most? This is Sanders' "user as partner" actually working at the building scale. Users adding cheap hardware to expand what their system can do. That's co-creation in practice, not theory. Compare it to Liciotti's monolithic approach where everything ran on one device - this is way more flexible.
+
+But there's a gap. This is pure IoT without spatial awareness. It doesn't know about rooms or building geometry like Dave's BIM integration did. That's the bridge we need for our framework.
+
+---
+
+**Cross-References:** <br>
+Theory: [Sanders & Stappers (2008)](#sanders--stappers-2008---co-creation-and-the-new-landscapes-of-design) (User empowerment philosophy) <br>
+Infrastructure: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (Could distribute BIM/IoT processing) <br>
+Comparison: [Liciotti et al. (2020)](#liciotti-et-al-2020---a-sequential-deep-learning-application-for-recognising-human-activities-in-smart-homes) (Monolithic vs. distributed AI)
+
+</details>
+
+### [Adreani et al., 2024] - Smart City Digital Twin Framework for Real-Time Multi-Data Integration
+<details>
+<summary>View Analysis Details</summary>
+
+#### Citation (APA 7)
+> Adreani, L., Bellini, P., Fanfani, M., Nesi, P., & Pantaleo, G. (2024). Smart City Digital Twin Framework for Real-Time Multi-Data Integration and Wide Public Distribution. *IEEE Access*, 12, 76277-76305. https://doi.org/10.1109/ACCESS.2024.3406795
+
+- **DOI:** https://doi.org/10.1109/ACCESS.2024.3406795
+- **Code Source:** [Link](https://github.com/disit/snap4city)
+- **Code Analysis:** [Link](../../blob/main/code/adreani-et-al-2024.md)
+- **Google Scholar:** [Link](https://scholar.google.com/scholar?q=Smart+City+Digital+Twin+Framework+Adreani+2024)
+- **ResearchGate:** [Link](https://www.researchgate.net/publication/375921774_Smart_City_Digital_Twin_Framework_for_Real-Time_Multi-Data_Integration_and_Wide_Public_Distribution)
+- **IEEE Xplore:** [Link](https://ieeexplore.ieee.org/document/10540577)
+
+---
+
+**From Buildings to Cities**
+
+We had the pieces. Sanders' philosophy, Dave's BIM/IoT bridge, Aavild's distributed processing. But everything was stuck at building scale. What about cities?
+
+That's what Snap4City solves. And it's not a prototype (it's live in Florence, running right now) . Citizens propose changes (like closing a street for a bike lane), the system simulates traffic impact and air quality changes, they see results in 3D, then vote. That's participatory urbanism for real.
+
+![Snap4City Architecture](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/adreani-fig1.png)<br>
+*Fig 1. Three layers: data everywhere (IoT, BIM, social media), smart processing, citizen apps. (Source: Adreani et al., 2024)*
+
+**Three Layers, One Vision**
+
+Layer 1 eats data from everywhere. IoT through FIWARE (like Dave used), BIM through BIMserver, traffic cameras, social feeds, GIS. Everything. Layer 2 does the thinking (traffic sims, pollution modeling, what-if scenarios) . Layer 3 puts it in web/mobile apps that normal people actually use.
+
+The semantic backbone is what got us. Roads aren't just "Road A connects to Road B" ( they're rich knowledge graphs with speed limits, lane details, municipality boundaries, traffic flow patterns ) . The system can reason about relationships.
+
+![Semantic Road Graph](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/adreani-fig2.png)<br>
+*Fig 2. Roads as semantic relationships - KM4City knowledge base in action. (Source: Adreani et al., 2024)*
+
+Here's the what-if engine:
+
+```javascript
+// Core concept from their federation API
+class FederationAPI {
+    runWhatIfScenario(changes) {
+        // Citizen proposes: "Close Via Cavour for bike lane"
+        // System reasons: affects 12 roads, impacts 3 bus routes
+        // Simulates: +15% bike traffic, -8% car traffic, -12% local pollution
+        // Returns: 3D visualization of the impact
+    }
+}
+```
+
+Compare to Mendonça's compliance checking. Mendonça verified if buildings meet codes. Snap4City simulates if changes will improve or worsen things *before* construction. Big difference.
+
+**BIM at City Scale**
+
+Snap4BIM extends what Dave showed us. Dave did BIM/IoT for one building (Otaniemi campus). This does it citywide. Real-time sensor overlays on 3D building models, all in your browser. No proprietary software ( Wilson's escape from vendor lock-in, urban edition ).
+
+**The Gap**
+
+Aavild's distributed home system and Snap4City's urban twin don't talk to each other yet. How does your smart home data flow into the city model? That bridge is still manual. And while the tech supports accessibility data, the specific workflows Zhou called for (deep disability community participation) need development.
+
+---
+
+**Cross-References:** <br>
+Philosophy: [Sanders & Stappers (2008)](#sanders--stappers-2008---co-creation-and-the-new-landscapes-of-design) (Co-creation at urban scale) <br>
+Building Scale: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (BIM/IoT extended citywide) <br>
+Policy Context: [Zhou et al. (2024)](#zhou-et-al-2024---smart-cities-for-people-with-disabilities) (Platform for inclusive cities) <br>
+Compliance: [Mendonça & Ferreira (2024)](#mendonça--ferreira-2024---automated-code-compliance-checking-using-ids) (Checking → simulation)
+
+</details>
+
+### [Thames Water & Ofwat, 2024] - Unlocking Digital Twins Toolkit
+<details>
+<summary>View Analysis Details</summary>
+
+#### Citation (APA 7)
+> Thames Water & Ofwat. (2024). *Unlocking Digital Twins Toolkit*. UK Water Industry National Environment Programme. https://github.com/Sand-EnterpriseAI/udt-clean-water-toolkit
+
+- **Ofwat Competetion Result Webpage**: [Link](https://waterinnovation.challenges.org/winners/unlocking-digital-twins/)
+- **Thames Water Project Webpage**: [Link](https://www.thameswater.co.uk/about-us/innovation/unlocking-digital-twins)
+- **Code Source:** [UDT Toolkit Repository](https://github.com/Sand-EnterpriseAI/udt-clean-water-toolkit)
+- **Code Analysis:** [Link](../../blob/main/code/ofwat-thames-2024.md)
+
+---
+
+**Infrastructure Scale Finally Closes the Loop**
+
+This toolkit is a turning point for us because it completes the multi-scale picture we've been building. We had Aavild's distributed home automation at the building level, Adreani's Snap4City at the urban scale—but what about the massive infrastructure networks that connect entire regions? That's exactly what Thames Water tackles here. This work is not actually about buildings but infrastructure for them. Water companies across England are pooling public funding to build open-source tools for modeling their pipe networks, pump stations, and treatment facilities. This is participatory design at the infrastructure scale, and it's quite different from what Sanders described in 2008.
+
+**Why Two Databases? The Graph-GIS Relationship**
+
+Here's the clever part: water infrastructure data lives in PostGIS (a spatial database), but when you need to trace which neighborhoods lose water if valve V123 fails, you're doing network analysis—not spatial queries. So they built a dual-database architecture. PostGIS stores the geometry (where pipes are), Neo4j stores the topology (what connects to what). The transformation between these two formats is the heart of their system.
+
+![Neo4j Network Query Example](https://raw.githubusercontent.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/refs/heads/main/assets/ofwat-ss2.png)<br>
+*Screenshot 2. This Cypher query shows how to find pipe connections by material—critical for planning copper pipe replacements across the network (Source: Thames Water, 2024)*
+
+The most critical code from our detailed analysis is their GIS-to-graph transformer:
+
+```python
+class NetworkTransformer:
+    """Transforms GIS data to graph representation"""
+    def transform_to_graph(self, gis_data):
+        nodes = self._create_network_nodes(gis_data.points)
+        edges = self._create_network_edges(gis_data.lines, nodes)
+        return GraphNetwork(nodes, edges, spatial_ref=gis_data.crs)
+```
+
+This snippet matters because it bridges the gap between how infrastructure data is stored (geospatial) and how it needs to be analyzed (as networks). Without this transformation, you can't answer "what happens downstream if this valve closes?"
+
+**Open Source, Public Money, Sector-Wide Benefit**
+
+The governance model here is fascinating for our research. Public water infrastructure funding (from Ofwat) is being used to create open-source tools that competing water companies can all use. That's Zhou's national framework meeting Sanders' participatory ideals in a very practical way. Instead of each company building proprietary systems, they're collaborating on shared tooling. The CWM library (core water modeling) is separated from CWA (the API wrapper), so anyone can plug this into their existing systems.
+
+**The Integration Gap We Still Face**
+
+What we're missing now is integration across scales. Aavild's home sensors, Adreani's city dashboard, and Thames Water's regional infrastructure (they're all isolated). Dave showed us how to bridge BIM and IoT at the building level. Adreani extended that to urban digital twins using FIWARE. But there's no standard yet for connecting building-level participation (users controlling their smart homes) to city-level planning (Snap4City's what-if scenarios) to infrastructure-level operations (UDT's network analysis). That's the synthesis challenge for our framework.
+
+---
+**Cross-References:** <br>
+Building Scale: [Aavild et al. (2024)](#aavild-et-al-2024---distributed-home-automation-with-home-assistant) (Distributed systems foundation) <br>
+Urban Scale: [Adreani et al. (2024)](#adreani-et-al-2024---smart-city-digital-twin-framework-for-real-time-multi-data-integration) (Digital twin patterns) <br>
+BIM/IoT Bridge: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (Standards for integration) <br>
+National Framework: [Zhou et al. (2022)](#zhou-et-al-2024---smart-cities-for-people-with-disabilities) (Policy context)
+
+</details>
