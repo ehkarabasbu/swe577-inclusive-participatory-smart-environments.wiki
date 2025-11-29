@@ -35,6 +35,10 @@ _Please note: This is an evolving glossary. New terms will be added as they are 
 
 ### 3. Smart Environment Technical Integrations
 
+* **Industry Foundation Classes (IFC):**
+    * *Definition:* The open standard (ISO 16739) that lets different software share building models by defining what objects actually are, not just their geometry. (Dave et al., 2018). 
+    * **Important:** We see this as the "static" backbone of our framework; it gives meaning to the raw data so our system knows a sensor is on a "wheelchair ramp," not just a random surface.
+
 * **BIM-IoT Integration:**
     * *Definition:* Connects 3D building models (BIM/IFC) to live IoT sensors using a 3-layer system (Dave et al., 2018).
     * **Important:** *This is the "how-to" guide for our research's core SWE+Architecture goal, letting our system know **where** things are happening.*
