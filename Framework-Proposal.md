@@ -223,7 +223,8 @@ Here’s what went down. We started with Sanders’ ideas, tied them to Wilson�
 ---
 
 **Cross-References:** <br>
-Building Scale: [Aavild et al. (2024)](Related-Work#aavild-et-al-2024---distributed-home-automation-with-home-assistant) (Distributed systems foundation) <br>
-Urban Scale: [Adreani et al. (2024)](Related-Work#adreani-et-al-2024---smart-city-digital-twin-framework-for-real-time-multi-data-integration) (Digital twin patterns) <br>
-BIM/IoT Bridge: [Dave et al. (2018)](Related-Work#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (Standards for integration) <br>
-National Framework: [Zhou et al. (2024)](Related-Work#zhou-et-al-2024---smart-cities-for-people-with-disabilities) (Policy context)
+Building Scale: [Aavild et al. (2024)](../Related-Work#aavild-et-al-2024---distributed-home-automation-with-home-assistant) (Distributed systems foundation) <br>
+Urban Scale: [Adreani et al. (2024)](../Related-Work#adreani-et-al-2024---smart-city-digital-twin-framework-for-real-time-multi-data-integration) (Digital twin patterns) <br>
+BIM/IoT Bridge: [Dave et al. (2018)](../Related-Work#dave-et-al-2018---a-framework-for-integrating-bim-and-iot-through-open-standards) (Standards for integration) <br>
+National Framework: [Zhou et al. (2024)](../Related-Work#zhou-et-al-2024---smart-cities-for-people-with-disabilities) (Policy context) <br>
+National Framework: [Thames Water (2024)](../Related-Work#thames-water--ofwat-2024---unlocking-digital-twins-toolkit) (Infrastructure digital twin)
