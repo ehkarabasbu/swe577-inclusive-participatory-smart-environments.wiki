@@ -11,6 +11,7 @@ This section provides direct access to the primary documents that structure the 
 * **[Detailed Work Plan](./Roadmap)**: The official week-by-week work plan, outlining all tasks, deliverables, and deadlines.
 * **[Related Work](./Related-Work)**: A comprehensive and structured review of the academic literature relevant to this research.
 * **[Key Concepts](./Key-Concepts)**: A glossary of essential terminology, standards, and frameworks (e.g., BIM, IFC, IDS, Digital Twin).
+* **[Framework Proposal](./Framework-Proposal)**: The conceptual framework proposal integrating findings from Weeks 2-6.
 
 ---
 
