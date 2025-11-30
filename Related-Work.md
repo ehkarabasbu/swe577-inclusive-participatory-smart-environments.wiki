@@ -281,7 +281,7 @@ Infrastructure: [Dave et al. (2018)](#dave-et-al-2018---a-framework-for-integrat
 - **Code Source:** [Link](https://github.com/buildingSMART/IDS)
 - **Code Analysis:** [Link](https://github.com/ehkarabasbu/swe577-inclusive-participatory-smart-environments/blob/main/code/mendonca-ferreira-2024.md)
 - **Google Scholar:** [Link](https://scholar.google.com/scholar?q=A+Use+Case+for+Automated+Code+Compliance+Checking+of+Accessibility+Requirements+in+Portugal+using+the+Information+Delivery+Specification+(IDS)+Mendon%C3%A7a+Ferreira+2024)
-- **ResearchGate:** [Link](https://www.researchgate.net/publication/370439774_Automated_code_compliance_checking_research_based_on_BIM_and_knowledge_graph)
+<!-- - **ResearchGate:** [Link](https://www.researchgate.net/publication/370439774_Automated_code_compliance_checking_research_based_on_BIM_and_knowledge_graph) -->
 
 ---
 
